@@ -1,0 +1,3 @@
+# Install PyTorch with the CUDA wheel appropriate for your NVIDIA driver.
+# Keep the normal backend requirements.txt unchanged.
+torch>=2.7,<3
